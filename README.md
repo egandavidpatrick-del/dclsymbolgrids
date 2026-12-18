@@ -221,7 +221,7 @@ Physical storage locations are decoupled from application logic via Windows Syst
 * **Independent Relocation:** IT administrators can migrate the entire `Symbols` tree—or offload a single discipline library to a regional DFS share or cloud cache—simply by updating its environment variable, with zero changes required in `ghsymbols.lsp` or `Symbols.lsp`.
 * **Graceful Offline Fallback:** If an environment variable is unset during local workstation testing, the driver automatically falls back to a standard local path without throwing runtime errors.
 
-#### 2. Standardized Repository Topology
+#### 2. Standardised Repository Topology
 Each discipline package follows an identical, predictable folder layout so the governance router (`ghsymbols.lsp`) and UI driver (`Symbols.lsp`) operate identically across every engineering department:
 
 ```text
