@@ -165,18 +165,14 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 [Back to top](#enterprise-project)
 ## 💡 Solution
 
-The application solves the manual, time-consuming, tedious and error-prone process of completing a Document Issue Register for AEC projects.
+### Solution
 
-How it works:
+**DCL Symbols Grid** replaces cumbersome, path-brittle CAD Tool Palettes with a lightweight, modal visual browser built entirely in classic AutoLISP and DCL—allowing engineers to search, preview, and place standardized CAD blocks in seconds.
 
-1. User selects the master Excel register - Document Issue Register.xls or Document Issue Register.xlsx
-2. User points to a folder containing Mechanical or Electrical PDF drawings - app auto-detects [ 10 Drawing(s) ]
-3. User confirms Recipients List - Client, Architect, PM, QS, Contractors with initials
-4. User selects optional contract docs - Electrical / Mechanical Spec & Pricing with revision, plus supporting docs - Design Risk Assessment, Inspection Plan, BCAR Schedule
-4. User sets mandatory issue data - Issue Date, Issued For - Information, Delivery Method - WeTransfer, Sheet Size - A4
-6. Clicks <b>Update Register</b> - app automatically populates the Excel register with drawing numbers, drawing names, sheet sizes, revisions, recipients and generates the dated PDF Document Issue Register [Date].pdf in the output directory
-
-Replaces manual copying of drawing names, dates and recipient details with an automated WinForms C# workflow that ensures consistency, accuracy across document issues.
+* **Eliminates Palette Scrolling:** Combines a real-time plain-English keyword search and discipline category filter (`All Categories`, `HV`, `LV`, `Switchgear`) across a high-density 48-tile (`6 × 8`) slide grid so any symbol can be located in seconds.
+* **Reclaims Full Screen Space:** Runs as a transient modal dialog that closes immediately upon symbol selection, returning 100% of the drawing viewport without permanent docking palettes.
+* **Enforces Drawing Standards Automatically:** Generates the required discipline layer (`E-HV`, `E-LV`, `E-SWG`) on demand only when a block is placed, inserts master `.dwg` blocks at a verified 1:1 scale factor, and launches `DDATTE` attribute editing exclusively when attributed blocks are inserted.
+* **Zero-Touch Enterprise Deployment:** Resolves all `.dcl`, `.slb`, and `.dwg` paths dynamically through OS environment variables (`GH_*`) with zero external `.NET`, ARX, or `vl-*` dependencies—enabling seamless IT relocation across servers or cloud drives and native compatibility across AutoCAD, BricsCAD, progeCAD, and IntelliCAD.
 
 ---
 [Back to top](#enterprise-project)
