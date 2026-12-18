@@ -24,9 +24,9 @@ The DCL Symbols Grid solves this by combining dynamic environment-variable path 
 
 Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, this custom DCL Symbols Grid lets you filter by discipline or search in plain English to find and place any symbol in seconds.
 
-# 🧭 Auto Document Issue Register Updater (Case Study – Custom Utility Application)
+# 🧭  DCL (Dialog Control Language) Symbol Grids
 
-<i>Preloaded with 100 sample symbols, DCL Symbols Grid provides a fast, intuitive way to locate and insert standardized CAD blocks in just a few clicks. Filtering and rendering across large symbol libraries executes almost instantaneously</i>
+<i>Preloaded with 100 sample symbols, DCL Symbols Grid provides a fast, intuitive way to locate and insert standardised CAD blocks in just a few clicks. Filtering and rendering across large symbol libraries executes almost instantaneously</i>
 <p align="left">
 <img src="/images/image1.png" width="100%" alt="Auto Document Issue Updater Main User Interface">
 </p>
