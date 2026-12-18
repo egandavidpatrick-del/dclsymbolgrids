@@ -137,13 +137,13 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 
 ### End-to-End Execution Workflow
 
- 1. Dynamic Discovery: The user invokes GHSYMBOLS (or SYMBOLS), and the router reads OS environment variables (getenv) to locate the active discipline directory without hardcoded drive letters.
+ 1. **Dynamic Discovery:** The user invokes GHSYMBOLS (or SYMBOLS), and the router reads OS environment variables (getenv) to locate the active discipline directory without hardcoded drive letters.
  
- 2. Instant Preview & Filtering: Symbols.lsp loads GH_ELEC_617.dcl and streams vector previews directly from GH_ELEC_617.slb into the 48-tile grid, filtering in real time as the user selects a category or types a plain-English search term.
+ 2. **Instant Preview & Filtering:** Symbols.lsp loads GH_ELEC_617.dcl and streams vector previews directly from GH_ELEC_617.slb into the 48-tile grid, filtering in real time as the user selects a category or types a plain-English search term.
 
- 3. Zero-Clutter Handoff: Double-clicking a tile (or clicking Insert) captures the chosen symbol and scale factor, immediately unloads the DCL dialog to restore 100% of the viewport, and prompts for an insertion point.
+ 3. **Zero-Clutter Handoff:** Double-clicking a tile (or clicking Insert) captures the chosen symbol and scale factor, immediately unloads the DCL dialog to restore 100% of the viewport, and prompts for an insertion point.
 
- 4. Standards-Compliant Placement: If the user picks a point (cancelling with Esc leaves the drawing untouched), gh-insert-symbol verifies the .dwg file, creates the target discipline layer on demand (E-HV, E-LV, or E-SWG), inserts the block at the specified scale with command echoing suppressed, and automatically opens DDATTE only if the block contains attributes.
+ 4. **Standards-Compliant Placement:** If the user picks a point (cancelling with Esc leaves the drawing untouched), gh-insert-symbol verifies the .dwg file, creates the target discipline layer on demand (E-HV, E-LV, or E-SWG), inserts the block at the specified scale with command echoing suppressed, and automatically opens DDATTE only if the block contains attributes.
 
 ---
 
