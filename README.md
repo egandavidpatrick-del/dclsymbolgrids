@@ -256,8 +256,6 @@ GH_CAD_STANDARDS/
 <a id="results"></a>
 ## 📊 Results
 
-### Results
-
 In production case-study benchmarking across a **100-symbol IEEE electrical library**, **DCL Symbols Grid** delivered measurable improvements in symbol lookup speed, drawing hygiene, and IT maintainability compared to traditional CAD Tool Palettes:
 
 * **3-Click Symbol Placement:** Engineers locate, preview, and place any standardised block into a drawing in **3 clicks**—eliminating the multi-second vertical scrolling and tab hunting required in crowded Tool Palettes.
