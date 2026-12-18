@@ -5,7 +5,7 @@
 ![Last Commit](https://img.shields.io/github/last-commit/egandavidpatrick-del/saubon-synogen)
 
 
-#  Custom DCL (Dialog Control Language Symbol Grids Powered by AutoLISP
+#  Custom DCL (Dialog Control Language) Symbol Grids Powered by AutoLISP
 
 ## Scroll down to the table of contents and select the Live Demo link to view demo video.
 
