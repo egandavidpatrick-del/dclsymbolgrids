@@ -281,8 +281,6 @@ In production case-study benchmarking across a **100-symbol IEEE electrical libr
 
 David Egan
 
-Sole Software Developer, Systems Designer, and Solutions Architect for the Auto Document Issue Register Updater (Case Study – Custom Utility Application)
-
-**Note:** The Auto Document Issue Register Updater software is not commercially available.
+Sole Software Developer, Systems Designer, and Solutions Architect for the DCL (Dialog Control Language) Symbol Grids
 
 <a href="https://www.linkedin.com/in/davidpatrickegan">LinkedIn</a> 
