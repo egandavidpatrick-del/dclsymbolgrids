@@ -124,6 +124,18 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 
 <img src="/images/image2.jpg" width="50%" alt="DCL (Dialog Control Language) Symbol Grids Architecture">
 
+### Component Breakdown
+
+| Component | Technology | Responsibility |
+| :--- | :--- | :--- |
+| **OS Environment Variables** | Windows System / User Env (`GH_*`) | Decouples physical network, local, or cloud paths from application code for zero-touch IT relocation |
+| **Governance Router (`ghsymbols.lsp`)** | Classic AutoLISP | Scans configured `GH_*` environment variables, presents a command-line selector when multiple disciplines exist, and delegates execution |
+| **Core Driver (`Symbols.lsp`)** | Classic AutoLISP (`vl-*` free) | Manages DCL dialog lifecycle, real-time substring search, pagination, on-demand layer creation (`entmake`), 1:1 block insertion, and conditional `DDATTE` attribute editing |
+| **Dialog UI (`GH_ELEC_617.dcl`)** | DCL (Dialog Control Language) | Renders the modal 48-tile (`6 × 8`) visual grid, category dropdown, keyword search bar, and insertion scale input |
+| **Slide Library (`GH_ELEC_617.slb`)** | Binary CAD Vector Slide Archive | Packages pre-rendered `.sld` vector slides into a single binary file for instantaneous preview rendering inside DCL `image_button` tiles |
+| **Master Symbol Blocks (`*.dwg`)** | Standardized 1:1 CAD Drawings | Plain-English named block definitions drawn on Layer `0` (`ByLayer`), organized into discipline subfolders (`HV`, `LV`, `Switchgear`) |
+
+
 ---
 
 [Back to top](#enterprise-project)
