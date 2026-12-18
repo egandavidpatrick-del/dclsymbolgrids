@@ -135,6 +135,8 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 | **Slide Library (`GH_ELEC_617.slb`)** | Binary CAD Vector Slide Archive | Packages pre-rendered `.sld` vector slides into a single binary file for instantaneous preview rendering inside DCL `image_button` tiles |
 | **Master Symbol Blocks (`*.dwg`)** | Standardised 1:1 CAD Drawings | Plain-English named block definitions drawn on Layer `0` (`ByLayer`), organized into discipline subfolders (`HV`, `LV`, `Switchgear`) |
 
+### End-to-End Execution Workflow
+
  1. Dynamic Discovery: The user invokes GHSYMBOLS (or SYMBOLS), and the router reads OS environment variables (getenv) to locate the active discipline directory without hardcoded drive letters.
  
  2. Instant Preview & Filtering: Symbols.lsp loads GH_ELEC_617.dcl and streams vector previews directly from GH_ELEC_617.slb into the 48-tile grid, filtering in real time as the user selects a category or types a plain-English search term.
