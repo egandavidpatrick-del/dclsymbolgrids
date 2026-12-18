@@ -9,11 +9,9 @@
 
 ## Scroll down to the table of contents and select the Live Demo link to view demo video.
 
-A bespoke **C# WinForms desktop application** developed as a case study to showcase how a Document Issue Registers can be automatically completed within the AEC (Architecture, Engineering & Construction) industry.
-
-Document Issue Registers are commonly maintained as bespoke Excel workbooks, with each organisation using its own structure, formatting, document requirements and issue workflows. This makes a universal solution impractical.
-
-The Auto Document Issue Register Updater demonstrates this approach by combining **PDF drawing discovery and validation, Excel register integration, document revision management, recipient management, issue controls and automated PDF generation** into a single desktop workflow. 
+A bespoke AutoLISP and DCL CAD utility developed as an enterprise standards framework to showcase how large-scale symbol libraries can be searched, governed, and inserted rapidly within the AEC (Architecture, Engineering & Construction) industry.
+Standard CAD Tool Palettes quickly become unwieldy as discipline libraries grow, forcing engineers into intensive manual scrolling while leaving block scaling, layer assignment, and file paths vulnerable to local user overrides. Across multi-office engineering organisations, maintaining consistent palette configurations and network paths is notoriously brittle.
+The DCL Symbols Grid solves this by combining dynamic environment-variable path resolution, real-time plain-English keyword search, discipline category filtering, on-demand layer generation, 1:1 scale enforcement, and conditional attribute prompting into a single, zero-clutter modal CAD workflow.
 
 ### Repository Scope
 
