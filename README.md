@@ -275,7 +275,7 @@ It enforces mandatory completion of Issued For, Document Delivery and Sheet Size
 <a id="live-demo"></a>
 ## 🔴 Live Demo
 
-[Complete a Document Issue Register the quick and easy way Demo video](https://youtu.be/whuJu3gynh4)
+[Complete a Document Issue Register the quick and easy way Demo video](https://youtu.be/KnZGSfpcWVQ)
 
 ---
 [Back to top](#enterprise-project)
