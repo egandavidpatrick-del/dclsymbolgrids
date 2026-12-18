@@ -72,11 +72,8 @@ The DCL (Dialog Control Language) Symbol Grids was originally developed for the 
 
 ```text
 
-/guide/user-guide
-  Auto Document Issue Register Updater User Guide Version 1.0.(PDF)
-
 /images/
-  Auto Document Issue Register Updater screenshots
+  DCL (Dialog Control Language) Symbol Grids User Interface
 
 ```
 
