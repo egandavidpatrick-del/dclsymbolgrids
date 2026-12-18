@@ -64,7 +64,7 @@ I build software the way it was 20 years ago: solve the actual problem, then get
 [Back to top](#enterprise-project)
 <a id="platform-overview"></a>
 ## 🌐 Platform Overview
-The Auto Document Issue Register Updater was originally developed for the AEC (Architecture, Engineering & Construction) industry, where organisations commonly update and maintain document issue registers.
+The DCL (Dialog Control Language) Symbol Grids was originally developed for the AEC (Architecture, Engineering & Construction) industry, where organisations commonly insert symbols into their drawings.
 
 [Back to top](#enterprise-project)
 <a id="repository-contents"></a>
