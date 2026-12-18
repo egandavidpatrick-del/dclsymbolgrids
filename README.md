@@ -4,11 +4,8 @@
 ![License](https://img.shields.io/github/license/egandavidpatrick-del/saubon-synogen)
 ![Last Commit](https://img.shields.io/github/last-commit/egandavidpatrick-del/saubon-synogen)
 
-## Auto Document Issue Register Updater User Guide
-* [01. Auto Document Issue Register Updater User Guide](guide/user-guide/AUTO%20DOCUMENT%20ISSUE%20REGISTER%20UPDATER%20USER%20GUIDE%20VERSION%201.0.pdf)
 
-
-#  Auto Document Issue Register Updater (Case Study – Custom Utility Application)
+#  Custom DCL (Dialog Control Language Symbol Grids Powered by AutoLISP
 
 ##  Because Document Issue Registers are heterogenous in companies the Auto Document Issue Register Updater is not a one-size-fits-all solution. The Auto Document Issue Register Updater isn't a commercial product, but rather a proof-of-concept highlighting the type of unique automation that can be achieved.
 
