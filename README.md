@@ -206,12 +206,45 @@ Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCen
 <a id="operational-infrastructure"></a>
 ## ⚙️ Operational Infrastructure
 
-**Development and Test Environment**
+### Operational Infrastructure
 
-- Developed and tested on Windows 11 Pro x64-bit Computer.
+**DCL Symbols Grid** is engineered for zero-touch enterprise rollout, relying strictly on native Windows OS environment variables and a locked-down, read-only directory structure rather than local registry hacks, hardcoded drive letters, or user-editable profile paths.
 
-**Software Requirements**
-- Microsoft Office 365 is Installed on the users computer ensuring Microsoft Excel is installed.
+#### 1. OS Environment-Variable Resolution (`GH_*`)
+Physical storage locations are decoupled from application logic via Windows System or User environment variables pushed through **Group Policy (GPO)** or **Microsoft Intune**:
+
+| Environment Variable | Target Discipline Library | Example Enterprise Path |
+| :--- | :--- | :--- |
+| **`GH_ELEC_617`** | IEC 60617 Electrical Symbols | `X:\GH_CAD_STANDARDS\Symbols\GH_ELEC_617` |
+| **`GH_ELEC_IEEE`** | IEEE / ANSI Electrical Symbols | `X:\GH_CAD_STANDARDS\Symbols\GH_ELEC_IEEE` |
+| **`GH_PID_ISA`** | ISA S5.1 Process & Instrumentation | `X:\GH_CAD_STANDARDS\Symbols\GH_PID_ISA` |
+| **`GH_MECH_ISO`** | ISO Mechanical & Piping Symbols | `X:\GH_CAD_STANDARDS\Symbols\GH_MECH_ISO` |
+
+* **Independent Relocation:** IT administrators can migrate the entire `Symbols` tree—or offload a single discipline library to a regional DFS share or cloud cache—simply by updating its environment variable, with zero changes required in `ghsymbols.lsp` or `Symbols.lsp`.
+* **Graceful Offline Fallback:** If an environment variable is unset during local workstation testing, the driver automatically falls back to a standard local path without throwing runtime errors.
+
+#### 2. Standardized Repository Topology
+Each discipline package follows an identical, predictable folder layout so the governance router (`ghsymbols.lsp`) and UI driver (`Symbols.lsp`) operate identically across every engineering department:
+
+```text
+GH_CAD_STANDARDS/
+└── Symbols/
+    └── GH_ELEC_617/                  <-- Resolved via GH_ELEC_617 env var
+        ├── Symbols/                  <-- Runtime UI & compiled slide assets
+        │   ├── GH_ELEC_617.dcl       <-- Modal 6x8 DCL dialog definition
+        │   ├── GH_ELEC_617.slb       <-- Self-contained binary vector slide archive
+        │   └── Symbols.lsp           <-- Classic AutoLISP driver & insertion engine
+        ├── HV/                       <-- Standardized 1:1 High-Voltage .dwg blocks
+        ├── LV/                       <-- Standardized 1:1 Low-Voltage .dwg blocks
+        └── Switchgear/               <-- Standardized 1:1 Switchgear .dwg blocks
+```
+
+#### 3. Runtime & Compatibility Footprint
+* **Zero External Dependencies:** Built in 100% pure classic AutoLISP and DCL (`vl-*` free), eliminating `.NET` runtime version conflicts, ARX recompilation across CAD releases, and third-party DLL security whitelisting.
+* **Multi-CAD Engine Support:** Runs natively on **AutoCAD**, **BricsCAD**, **progeCAD**, and **IntelliCAD** using standard built-in DCL and slide-library (`slide_image`) rendering engines.
+* **Non-Destructive Drawing Execution:** Verifies target `.dwg` block availability *before* modifying active layers or system variables, and wraps execution in local `*error*` handlers so `Esc` cancellations leave the drawing environment completely untouched.
+
+
 
 ---
 [Back to top](#enterprise-project)
