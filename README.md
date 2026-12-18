@@ -41,9 +41,9 @@ Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, 
 |:-----------:|:------------:|:------------:|:----------:|
 | 🌐 [Platform Overview](#platform-overview) | ✨ [Key Features](#key-features) | 📦 [Contents](#repository-contents) | 📊 [Results](#results) |
 | 💡 [Solution](#solution) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
-| 👥 [Who Is It For](#who-is-it-for) |🏗️ [Updater Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
+| 👥 [Who Is It For](#who-is-it-for) |🏗️ [Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [Infrastructure](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
-|  |  🔒 [File Locking](#File-Locking) |  | |
+|    | |
  | | |
 
 ---
