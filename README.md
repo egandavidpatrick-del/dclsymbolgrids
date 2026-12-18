@@ -206,8 +206,6 @@ Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCen
 <a id="operational-infrastructure"></a>
 ## ⚙️ Operational Infrastructure
 
-### Operational Infrastructure
-
 **DCL Symbols Grid** is engineered for zero-touch enterprise rollout, relying strictly on native Windows OS environment variables and a locked-down, read-only directory structure rather than local registry hacks, hardcoded drive letters, or user-editable profile paths.
 
 #### 1. OS Environment-Variable Resolution (`GH_*`)
