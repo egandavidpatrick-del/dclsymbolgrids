@@ -20,14 +20,9 @@ The Auto Document Issue Register Updater demonstrates this approach by combining
 > The production application was developed as a bespoke production development, its source code remains private. This repository provides the application screenshots, demo video material for the solution.
 
 
-## At a Glance
-
-✔ Winforms application
-✔ Comprehensive documentation
-
 # The problem
 
-Completing a Document Issue register typically is a time consuming, tedious and error intensive task completed manually. This manual approach is how most organisations complete a Document Issue Register even today.
+Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, this custom DCL Symbols Grid lets you filter by discipline or search in plain English to find and place any symbol in seconds.
 
 # 🧭 Auto Document Issue Register Updater (Case Study – Custom Utility Application)
 
