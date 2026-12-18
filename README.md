@@ -118,11 +118,10 @@ This repository includes:
 
 [Back to top](#enterprise-project)
 <a id="enola-architecture"></a>
-## 🏗️ Auto Document Issue Register Updater (Case Study – Custom Utility Application) Architecture 
+## 🏗️  DCL (Dialog Control Language) Symbol Grids Architecture 
 
 DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture that separates OS-level environment routing, modal UI presentation, and automated drawing insertion—allowing IT administrators to relocate or expand symbol libraries without modifying a single line of AutoLISP or DCL code.
-Show Code
-Download diagram SVG
+
 
 
 ---
