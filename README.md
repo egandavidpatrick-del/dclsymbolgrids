@@ -249,7 +249,7 @@ GH_CAD_STANDARDS/
 <a id="live-demo"></a>
 ## 🔴 Live Demo
 
-[Complete a Document Issue Register the quick and easy way Demo video](https://youtu.be/KnZGSfpcWVQ)
+[Locate and insert symbols from large symbol sets into your drawing the quick and easy way Demo video](https://youtu.be/KnZGSfpcWVQ)
 
 ---
 [Back to top](#enterprise-project)
