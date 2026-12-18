@@ -114,15 +114,6 @@ This repository includes:
 | GH_ELEC_617.slb                     | Compiled CAD Vector Slide Archive                                         | Stores pre-rendered vector previews for instant zero-lag tile rendering                                                         |
 | Symbols.lsp                         | Classic AutoLISP                                                          | Controls DCL event handling, search filtering, environment-variable path resolution, layer generation, and block insertion      |
 
-<h4>Integrated Development Environment</h4>
-
-- Microsoft Visual Studio 2022
-  
-<h4>Packager-Deployment</h4>
-
-- Microsoft Visual Studio 2022 Installer Projects
-
-- The Auto Document Issue Register Updater includes its own Windows installer (.MSI) and bootstrapper (setup.exe), allowing the software to be installed on any x64 computer. It can also be cleanly uninstalled via Programs and Features in the Control Panel.
 --- 
 
 [Back to top](#enterprise-project)
