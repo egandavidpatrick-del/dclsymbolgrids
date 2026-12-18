@@ -7,8 +7,6 @@
 
 #  Custom DCL (Dialog Control Language Symbol Grids Powered by AutoLISP
 
-##  Because Document Issue Registers are heterogenous in companies the Auto Document Issue Register Updater is not a one-size-fits-all solution. The Auto Document Issue Register Updater isn't a commercial product, but rather a proof-of-concept highlighting the type of unique automation that can be achieved.
-
 ## Scroll down to the table of contents and select the Live Demo link to view demo video.
 
 A bespoke **C# WinForms desktop application** developed as a case study to showcase how a Document Issue Registers can be automatically completed within the AEC (Architecture, Engineering & Construction) industry.
@@ -19,7 +17,7 @@ The Auto Document Issue Register Updater demonstrates this approach by combining
 
 ### Repository Scope
 
-> The production application was developed as a bespoke production development, its source code remains private. This repository provides the application screenshots, user guide, demo video material for the solution.
+> The production application was developed as a bespoke production development, its source code remains private. This repository provides the application screenshots, demo video material for the solution.
 
 
 ## At a Glance
