@@ -120,7 +120,7 @@ This repository includes:
 <a id="enola-architecture"></a>
 ## 🏗️  DCL (Dialog Control Language) Symbol Grids Architecture 
 
-DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture that separates OS-level environment routing, modal UI presentation, and automated drawing insertion—allowing IT administrators to relocate or expand symbol libraries without modifying a single line of AutoLISP or DCL code.
+DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture that separates OS-level environment routing, modal UI presentation, and automated drawing insertion—allowing IT administrators to relocate symbol libraries without modifying a single line of AutoLISP or DCL code.
 
 <img src="/images/image2.jpg" width="50%" alt="DCL (Dialog Control Language) Symbol Grids Architecture">
 
