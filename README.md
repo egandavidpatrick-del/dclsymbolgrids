@@ -84,7 +84,6 @@ The DCL (Dialog Control Language) Symbol Grids was originally developed for the 
 
 This repository includes:
 
-* User Guide
 * Application Screenshots
 ---
 [Back to top](#enterprise-project)
