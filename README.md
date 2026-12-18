@@ -154,7 +154,7 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 <h3>DCL (Dialog Control Language) Symbol Grids</h3>
 
 <p align="left">
-  <img src="./images/image1.png" width="49%" alt="alt="Auto Document Issue Register  - File Menu Options"
+  <img src="./images/image1.png" width="100%" alt="alt="Auto Document Issue Register  - File Menu Options"
 </p>
 
 💡 **Tip:** Click the image for the full-size version.
