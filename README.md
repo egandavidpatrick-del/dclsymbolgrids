@@ -90,24 +90,13 @@ This repository includes:
 <a id="key-features"></a>
 ## ✨Key Features
 
-- Auto-detects PDF drawings in selected directory - shows [ 10 Drawing(s) ] count in title bar
-- Implements aggressive drawing filename validation prior to updated in Excel register See sections 22.3 & 23.1 in the Auto Document Register Updater User Guide in this repository. The Auto Document Register Updater User Guide can be accessed from the top of this repository.
-- Browse and link to Document Issue Register Excel file - Document Issue Register.xls or Document Issue Register.xlsx
-- Sets Document Issue Register Directory - P:\2019 Projects\...\_Standards\
-- Sets Mechanical / Electrical Drawings Directory containing PDFs
-- Auto-generates Document Issue Register PDF File Name - Document Issue Register [Date].pdf
-- Sets Document Issue Register Output PDF Directory
-- Manages Recipients List - Client, Architect, Project Manager, Quantity Surveyor, Main Contractor, Mechanical Contractor, Electrical Contractor, Structural Engineer with Initials + Name fields
-- Issue Date picker - 02-09-26
-- Clear controls - Clear Recipients List, Clear Issue Register Fields, Clear Drawing Fields, Clear All Revisions Fields
-- Open in Excel / Open Drawing Directory / Open Register Directory / View Register PDF
-- Optional Contract Specification Documents with Revision - Electrical Contract Specification, Electrical Pricing Document, Mechanical Contract Specification, Mechanical Pricing Document
-- Optional Additional Supporting Documentation with Revision - Design Risk Assessment, Preliminary Inspection Plan, BCAR M&E Submittal Schedule
-- Issued For - Mandatory - Preliminary, Tender, Information, Scheme, Planning, Construction
-- Document Delivery - Mandatory - Prints, Shared Folder, WeTransfer, Email
-- PDF Output Sheet Size - A4 / A3
-- One-click <b>Update Register</b> - updates Excel and generates PDF register
-
+- Instant Plain-English Search & Category Filtering: Filter across large symbol libraries in real time by discipline category (All Categories, HV, LV, Switchgear) or partial plain-English keywords—eliminating the intensive scrolling of standard CAD Tool Palettes.
+- High-Density 48-Tile Visual Grid (6 × 8): Displays 48 vector slide previews per page from a self-contained .slb slide library with single-click selection highlighting and double-click placement.
+- Zero-Clutter Modal Interface: Closes automatically the moment a symbol is selected for placement, returning 100% of the drawing canvas without docking palettes or permanent screen bloat.
+- On-Demand Discipline Layer Enforcement: Automatically creates the required standardized layer (E-HV, E-LV, E-SWG) with predefined CAD color properties only when a symbol is placed—keeping drawings clean and free of unused layers.
+- Verified 1:1 Scale & Conditional Attribute Prompting: Inserts master .dwg blocks at an explicit scale factor with silent background execution, launching DDATTE automatically only when an attributed block is placed.
+- Environment-Variable Driven Architecture: Resolves all .dcl, .slb, and .dwg library paths dynamically via OS environment variables (PM_ELEC_617), enabling zero-touch server, drive, or cloud migration without modifying AutoLISP code.
+- Cross-Platform Classic AutoLISP Engine: Written in 100% pure classic AutoLISP and DCL with zero external .NET, ARX, or vl-* dependencies—running natively across AutoCAD, BricsCAD, progeCAD, and IntelliCAD environments.
 ---
 [Back to top](#enterprise-project)
 <a id="File-Locking"></a>
