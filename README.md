@@ -43,7 +43,7 @@ Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, 
 | 💡 [Solution](#solution) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
 | 👥 [Who Is It For](#who-is-it-for) |🏗️ [Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [Infrastructure](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
-|    | |
+
  | | |
 
 ---
