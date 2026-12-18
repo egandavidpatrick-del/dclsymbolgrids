@@ -190,13 +190,18 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 <a id="why-is-it-better-than-traditional-workflows"></a>
 ## 🚀 Why Is It Better Than Traditional Workflows?
 
-Auto Document Issue Register Updater is better than the traditional manual workflow because it replaces a tedious, time-consuming and error-intensive task that typically takes hours with a single-click process that completes a register in seconds. 
+### Why Is It Better Than Traditional Workflows?
 
-The software imposes aggressive drawing file import validation rules, only accepting valid PDF drawings from the selected directory and auto-detecting the drawing count in the title bar before any update can proceed. 
+Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCenter**, or manual **`INSERT` browsing**—all of which degrade rapidly as discipline libraries scale into hundreds of components across multi-office engineering teams.
 
-Instead of manually typing drawing numbers, drawing names, sheet sizes, revisions dates and recipient details, it auto-generates the dated PDF register and locks input and output to the correct project standards location. 
-
-It enforces mandatory completion of Issued For, Document Delivery and Sheet Size, maintains consistent revision control for electrical and mechanical specifications and supporting documents, centralises the eight AEC recipient roles with initials, and simultaneously generates both the Excel register and PDF output with instant access via Open in Excel and View PDF, eliminating copy and paste errors, inconsistent file locations and missing fields while keeping all data on-premises.
+| Workflow Dimension | Traditional Tool Palettes / Manual Insert | DCL Symbols Grid |
+| :--- | :--- | :--- |
+| **Symbol Discovery** | Intensive manual scrolling through long vertical tabs or nested folder trees | **Instant plain-English keyword search** paired with discipline category filtering |
+| **Screen Real Estate** | Docked palettes permanently consume 15%–25% of the drawing viewport | **Transient modal grid** closes upon selection, returning **100% of the canvas** |
+| **Path & Server Migration** | Hardcoded XML paths break whenever drives move (`C:\` → `X:\` or cloud shares), causing missing-icon errors | **OS environment-variable routing (`GH_*`)** redirects entire libraries with zero code or profile edits |
+| **Layer & Scale Governance** | Relies on user discipline or pre-bloated template layers; blocks often land on the wrong layer or scale | **On-demand discipline layer creation (`E-HV`, `E-LV`, `E-SWG`)** and verified 1:1 scale enforcement |
+| **Attribute Handling** | Either interrupts every placement with attribute prompts or leaves tags unedited | **Silent background placement** that launches `DDATTE` *only* when an attributed block is inserted |
+| **Deployment & Portability** | Heavy `.xtp` XML caches and `.NET`/ARX add-ins prone to profile corruption across CAD versions | **100% pure classic AutoLISP & DCL** (`vl-*` free) running natively across AutoCAD, BricsCAD, progeCAD, and IntelliCAD |
 
 ---
 [Back to top](#enterprise-project)
