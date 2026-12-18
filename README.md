@@ -17,7 +17,7 @@ The DCL Symbols Grid solves this by combining dynamic environment-variable path 
 
 ### Repository Scope
 
-> The production application was developed as a bespoke production development, its source code remains private. This repository provides the application screenshots, demo video material for the solution.
+> Built as a bespoke production tool, the underlying source code is proprietary and remains private. This repository serves as a visual case study, featuring interface screenshots and demonstration videos of the live workflow.
 
 
 # The problem
