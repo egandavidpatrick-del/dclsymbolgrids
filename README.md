@@ -260,14 +260,11 @@ GH_CAD_STANDARDS/
 
 In production case-study benchmarking across a **100-symbol IEC 60617 electrical library**, **DCL Symbols Grid** delivered measurable improvements in symbol lookup speed, drawing hygiene, and IT maintainability compared to traditional CAD Tool Palettes:
 
-* **3-Click Symbol Placement:** Engineers locate, preview, and place any standardized block into a drawing in **3 clicks**—eliminating the multi-second vertical scrolling and tab hunting required in crowded Tool Palettes.
+* **3-Click Symbol Placement:** Engineers locate, preview, and place any standardised block into a drawing in **3 clicks**—eliminating the multi-second vertical scrolling and tab hunting required in crowded Tool Palettes.
 * **Sub-Second Search & Grid Rendering:** Real-time plain-English keyword filtering and category switching across all **100 symbols** execute instantaneously, rendering **48 vector previews per page** directly from the compiled `.slb` archive with zero UI lag.
 * **100% Viewport Recovery:** Unlike docked palettes that permanently occupy 15%–25% of screen space, the transient DCL dialog unloads immediately upon symbol selection, returning **100% of the active drawing canvas**.
 * **Zero Layer Bloat & 100% Standards Compliance:** Every placed symbol lands automatically on its designated discipline layer (`E-HV`, `E-LV`, `E-SWG`) at a verified **1:1 scale**, while unused discipline layers are never created in the drawing database—and pressing `Esc` mid-command leaves the drawing completely untouched.
 * **Zero-Touch Library Relocation:** Migrating the entire symbol repository across local drives, network shares, or cloud directories requires updating a single OS environment variable (`GH_*`), resulting in **zero broken icon paths** and **zero AutoLISP code edits**.
-
-> *Benchmark responsiveness reflects testing on the Reference Test Machine documented on **page 5** of the **DCL Symbols Grid User Guide** (available at the top of this repository); actual UI speed depends on local workstation hardware.*
-
 
 [Back to top](#enterprise-project)
 <a id="project-status"></a>
