@@ -211,12 +211,17 @@ Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCen
 #### 1. OS Environment-Variable Resolution (`GH_*`)
 Physical storage locations are decoupled from application logic via Windows System or User environment variables pushed through **Group Policy (GPO)** or **Microsoft Intune**:
 
+#### Global Deployment Strategy
+
+To eliminate latency across international offices, our global deployment relies on Differential File Synchronisation (local caching and SSD mirroring). This approach ensures that the central master file—along with any real-time updates—is pushed instantly to every workstation worldwide. By running locally rather than over a network, users experience near-instantaneous speeds when navigating the DCL Symbol Grids.
+
+
 | Environment Variable | Target Discipline Library | Example Enterprise Path |
 | :--- | :--- | :--- |
-| **`GH_ELEC_617`** | IEC 60617 Electrical Symbols | `X:\GH_CAD_STANDARDS\Symbols\GH_ELEC_617` |
-| **`GH_ELEC_IEEE`** | IEEE / ANSI Electrical Symbols | `X:\GH_CAD_STANDARDS\Symbols\GH_ELEC_IEEE` |
-| **`GH_PID_ISA`** | ISA S5.1 Process & Instrumentation | `X:\GH_CAD_STANDARDS\Symbols\GH_PID_ISA` |
-| **`GH_MECH_ISO`** | ISO Mechanical & Piping Symbols | `X:\GH_CAD_STANDARDS\Symbols\GH_MECH_ISO` |
+| **`GH_ELEC_617`** | IEC 60617 Electrical Symbols | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_ELEC_617` |
+| **`GH_ELEC_IEEE`** | IEEE / ANSI Electrical Symbols | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_ELEC_IEEE` |
+| **`GH_PID_ISA`** | ISA S5.1 Process & Instrumentation | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_PID_ISA` |
+| **`GH_MECH_ISO`** | ISO Mechanical & Piping Symbols | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_MECH_ISO` |
 
 * **Independent Relocation:** IT administrators can migrate the entire `Symbols` tree—or offload a single discipline library to a regional DFS share or cloud cache—simply by updating its environment variable, with zero changes required in `ghsymbols.lsp` or `Symbols.lsp`.
 * **Graceful Offline Fallback:** If an environment variable is unset during local workstation testing, the driver automatically falls back to a standard local path without throwing runtime errors.
