@@ -213,7 +213,7 @@ Physical storage locations are decoupled from application logic via Windows Syst
 
 #### Global Deployment Strategy
 
-To eliminate latency across international offices, our global deployment relies on Differential File Synchronisation (local caching and SSD mirroring). This approach ensures that the central master file—along with any real-time updates—is pushed instantly to every workstation worldwide. By running locally rather than over a network, users experience near-instantaneous speeds when navigating the DCL Symbol Grids.
+To eliminate latency across international offices, global deployment relies on Differential File Synchronisation (local caching and SSD mirroring). This approach ensures that the central master file—along with any real-time updates—is pushed instantly to every workstation worldwide. By running locally rather than over a network, users experience near-instantaneous speeds when navigating the DCL Symbol Grids.
 
 
 | Environment Variable | Target Discipline Library | Example Enterprise Path |
