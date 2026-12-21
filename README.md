@@ -22,7 +22,7 @@ The DCL Symbol Grids solves this by combining dynamic profile-variable path reso
 
 # The problem
 
-Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, this custom DCL Symbols Grid lets you filter by discipline or search in plain English to find and place any symbol in seconds.
+Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, this custom DCL Symbol Grids lets you filter by discipline or search in plain English to find and place any symbol in seconds.
 
 # 🧭  DCL (Dialog Control Language) Symbol Grids
 
