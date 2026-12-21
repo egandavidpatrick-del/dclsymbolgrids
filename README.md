@@ -181,7 +181,7 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 
 * **CAD & BIM Managers:** Seeking a centrally governed, low-maintenance alternative to bloated `.xtp` Tool Palettes that enforces layer standards, 1:1 block scaling, and consistent symbol libraries across multi-office teams.
 * **Electrical, Instrumentation & Mechanical Design Engineers:** Working daily in schematic, P&ID, or layout drawings who need to find and place standard symbols in seconds without endless palette scrolling or cluttered viewports.
-* **IT Infrastructure & Enterprise Deployment Teams:** Requiring zero-touch deployment across Windows workstations—where library paths can be redirected across network shares, DFS caches, or cloud drives via OS environment variables (`GH_*`) without touching application code.
+* **IT Infrastructure & Enterprise Deployment Teams:** Requiring zero-touch deployment across Windows workstations—where library paths can be redirected across network shares, DFS caches, or cloud drives via AutoCAD registry profile variables (`GH_*`) without touching application code.
 * **Multi-CAD Environments:** Organisations running mixed fleets of **AutoCAD**, **BricsCAD**, **progeCAD**, or **IntelliCAD** that need a 100% pure classic AutoLISP and DCL solution with zero `.NET` or proprietary API dependencies.
 
 
