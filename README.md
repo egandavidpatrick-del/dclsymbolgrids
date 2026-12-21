@@ -101,7 +101,7 @@ This repository includes:
   
 - **Profile-Variable Driven Architecture:** Resolves all .dcl, .slb, and .dwg library paths dynamically via AutoCAD registry profile variables (GH_ELEC_617), enabling zero-touch server, drive, or cloud migration without modifying AutoLISP code.
   
-- **Cross-Platform Classic AutoLISP Engine:** Written in 100% pure classic AutoLISP and DCL with zero external .NET, ARX, or vl-* dependencies—running natively across AutoCAD, BricsCAD, progeCAD, and IntelliCAD environments.
+- **Cross-Platform Classic AutoLISP Engine:** Written in 100% pure classic AutoLISP and DCL with zero external .NET, ARX, or vl-* dependencies running natively across AutoCAD, BricsCAD, progeCAD, and IntelliCAD environments.
 ---
 
 [Back to top](#enterprise-project)
