@@ -226,7 +226,7 @@ Every AutoCAD workstation globally will have a custom ribbon with a symbols laun
 The command above fires the ghsymbols governance router lisp delegator. 
 
 
-| Environment Variable | Target Discipline Library | Example Enterprise Path |
+| Profile Variable | Target Discipline Library | Example Enterprise Path |
 | :--- | :--- | :--- |
 | **`GH_ELEC_617`** | IEC 60617 Electrical Symbols | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_ELEC_617` |
 | **`GH_ELEC_IEEE`** | IEEE / ANSI Electrical Symbols | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_ELEC_IEEE` |
