@@ -49,7 +49,7 @@ Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, 
 ---
 ## 🏗 Software Design Philosophy
 
-> **No AI. No ML No fluff. Just engineering.**
+> **No AI. No ML No Internet No fluff. Just engineering.**
 
 DCL (Dialog Control Language) Symbol Grids is built like the structures I trust — with reinforced concrete and steel. What that means for your company's workflow:
 
