@@ -196,7 +196,7 @@ Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCen
 | :--- | :--- | :--- |
 | **Symbol Discovery** | Intensive manual scrolling through long vertical tabs or nested folder trees | **Instant plain-English keyword search** paired with discipline category filtering |
 | **Screen Real Estate** | Docked palettes permanently consume 15%–25% of the drawing viewport | **Transient modal grid** closes upon selection, returning **100% of the canvas** |
-| **Path & Server Migration** | Hardcoded XML paths break whenever drives move (`C:\` → `X:\` or cloud shares), causing missing-icon errors | **OS environment-variable routing (`GH_*`)** redirects entire libraries with zero code or profile edits |
+| **Path & Server Migration** | Hardcoded XML paths break whenever drives move (`C:\` → `X:\` or cloud shares), causing missing-icon errors | **Profile-variable routing (`GH_*`)** redirects entire libraries with zero code or profile edits |
 | **Layer & Scale Governance** | Relies on user discipline or pre-bloated template layers; blocks often land on the wrong layer or scale | **On-demand discipline layer creation (`E-HV`, `E-LV`, `E-SWG`)** and verified 1:1 scale enforcement |
 | **Attribute Handling** | Either interrupts every placement with attribute prompts or leaves tags unedited | **Silent background placement** that launches `DDATTE` *only* when an attributed block is inserted |
 | **Deployment & Portability** | Heavy `.xtp` XML caches and `.NET`/ARX add-ins prone to profile corruption across CAD versions | **100% pure classic AutoLISP & DCL** (`vl-*` free) running natively across AutoCAD, BricsCAD, progeCAD, and IntelliCAD |
