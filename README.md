@@ -206,7 +206,7 @@ Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCen
 <a id="operational-infrastructure"></a>
 ## ⚙️ Operational Infrastructure
 
-**DCL Symbols Grid** is engineered for zero-touch enterprise rollout, relying strictly on native Windows OS environment variables and a locked-down, read-only directory structure rather than local registry hacks, hardcoded drive letters, or user-editable profile paths.
+**DCL Symbols Grid** is engineered for zero-touch enterprise rollout, relying strictly on AutoCAD registry profile variables and a locked-down, read-only directory structure rather than local registry hacks, hardcoded drive letters, or user-editable profile paths.
 
 #### 1. Profile-Variable Resolution (`GH_*`)
 Physical storage locations are decoupled from application logic via AutoCAD registry profile variables pushed through **Group Policy (GPO)** or **Microsoft Intune**:
