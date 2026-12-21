@@ -165,7 +165,7 @@ DCL Symbol Grids follows a decoupled, three-tier enterprise CAD architecture tha
 [Back to top](#enterprise-project)
 ## 💡 Solution
 
-**DCL Symbols Grid** replaces cumbersome, path-brittle CAD Tool Palettes with a lightweight, modal visual browser built entirely in classic AutoLISP and DCL—allowing engineers to search, preview, and place standardised CAD blocks in seconds.
+**DCL Symbols Grid** replaces cumbersome, path-brittle CAD Tool Palettes with a lightweight, modal visual browser built entirely in classic AutoLISP and DCL allowing engineers to search, preview, and place standardised CAD blocks in seconds.
 
 * **Eliminates Palette Scrolling:** Combines a real-time plain-English keyword search and discipline category filter (`All Categories`, `HV`, `LV`, `Switchgear`) across a high-density 48-tile (`6 × 8`) slide grid so any symbol can be located in seconds.
 * **Reclaims Full Screen Space:** Runs as a transient modal dialog that closes immediately upon symbol selection, returning 100% of the drawing viewport without permanent docking palettes.
