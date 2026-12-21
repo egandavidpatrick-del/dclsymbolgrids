@@ -190,7 +190,7 @@ DCL Symbol Grids follows a decoupled, three-tier enterprise CAD architecture tha
 <a id="why-is-it-better-than-traditional-workflows"></a>
 ## 🚀 Why Is It Better Than Traditional Workflows?
 
-Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCenter**, or manual **`INSERT` browsing**—all of which degrade rapidly as discipline libraries scale into hundreds of components across multi-office engineering teams.
+Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCenter**, or manual **`INSERT` browsing** all of which degrade rapidly as discipline libraries scale into hundreds of components across multi-office engineering teams.
 
 | Workflow Dimension | Traditional Tool Palettes / Manual Insert | DCL Symbols Grid |
 | :--- | :--- | :--- |
