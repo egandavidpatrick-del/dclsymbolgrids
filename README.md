@@ -90,7 +90,7 @@ This repository includes:
 <a id="key-features"></a>
 ## ✨Key Features
 
-- **Instant Plain-English Search & Category Filtering:** Filter across large symbol libraries in real time by discipline category (All Categories, HV, LV, Switchgear) or partial plain-English keywords—eliminating the intensive scrolling of standard CAD Tool Palettes.
+- **Instant Plain-English Search & Category Filtering:** Filter across large symbol libraries in real time by discipline category (All Categories, HV, LV, Switchgear) or partial plain-English keywords eliminating the intensive scrolling of standard CAD Tool Palettes.
 - **High-Density 48-Tile Visual Grid (6 × 8):** Displays 48 vector slide previews per page from a self-contained .slb slide library with single-click selection highlighting and double-click placement.
   
 - **Zero-Clutter Modal Interface:** Closes automatically the moment a symbol is selected for placement, returning 100% of the drawing canvas without docking palettes or permanent screen bloat.
