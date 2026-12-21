@@ -95,7 +95,7 @@ This repository includes:
   
 - **Zero-Clutter Modal Interface:** Closes automatically the moment a symbol is selected for placement, returning 100% of the drawing canvas without docking palettes or permanent screen bloat.
   
-- **On-Demand Discipline Layer Enforcement:** Automatically creates the required standardised layer (E-HV, E-LV, E-SWG) with predefined CAD color properties only when a symbol is placed—keeping drawings clean and free of unused layers.
+- **On-Demand Discipline Layer Enforcement:** Automatically creates the required standardised layer (E-HV, E-LV, E-SWG) with predefined CAD color properties only when a symbol is placed keeping drawings clean and free of unused layers.
   
 - **Verified 1:1 Scale & Conditional Attribute Prompting:** Inserts master .dwg blocks at an explicit scale factor with silent background execution, launching DDATTE automatically only when an attributed block is placed.
   
