@@ -234,7 +234,7 @@ The command above fires the ghsymbols governance router lisp delegator.
 | **`GH_MECH_ISO`** | ISO Mechanical & Piping Symbols | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_MECH_ISO` |
 
 * **Independent Relocation:** IT administrators can migrate the entire `Symbols` tree or offload a single discipline library to a regional DFS share or cloud cache simply by updating its profile variable, with zero changes required in `ghsymbols.lsp` or `Symbols.lsp`.
-* **Graceful Offline Fallback:** If an profile variable is unset during local workstation testing, the driver notifies the user No symbol library configured.
+* **Graceful Offline Fallback:** If an profile variable is unset during local workstation testing, the driver notifies the user "No symbol library configured."
 
 #### 2. Standardised Repository Topology
 Each discipline package follows an identical, predictable folder layout so the governance router (`ghsymbols.lsp`) and UI driver (`Symbols.lsp`) operate identically across every engineering department:
