@@ -217,7 +217,7 @@ To eliminate latency across international offices, global deployment relies on D
 
 The following directory has to be included in the AutoCAD search path for each workstation:
 
-C:\ProgramData\PM_CAD_Standards\Startup_LISP
+<i>C:\ProgramData\PM_CAD_Standards\Startup_LISP</i>
 
 Every AutoCAD workstation globally will have a custom ribbon with a symbols launch button to initialise the DCL Symbol Grids. The initialiser is as follows:
 
