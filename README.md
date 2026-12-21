@@ -99,7 +99,7 @@ This repository includes:
   
 - **Verified 1:1 Scale & Conditional Attribute Prompting:** Inserts master .dwg blocks at an explicit scale factor with silent background execution, launching DDATTE automatically only when an attributed block is placed.
   
-- **Environment-Variable Driven Architecture:** Resolves all .dcl, .slb, and .dwg library paths dynamically via OS environment variables (GH_ELEC_617), enabling zero-touch server, drive, or cloud migration without modifying AutoLISP code.
+- **Profile-Variable Driven Architecture:** Resolves all .dcl, .slb, and .dwg library paths dynamically via AutoCAD registry profile variables (GH_ELEC_617), enabling zero-touch server, drive, or cloud migration without modifying AutoLISP code.
   
 - **Cross-Platform Classic AutoLISP Engine:** Written in 100% pure classic AutoLISP and DCL with zero external .NET, ARX, or vl-* dependencies—running natively across AutoCAD, BricsCAD, progeCAD, and IntelliCAD environments.
 ---
