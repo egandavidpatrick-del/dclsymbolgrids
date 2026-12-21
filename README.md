@@ -221,7 +221,7 @@ The following directory has to be included in the AutoCAD search path for each w
 
 Every AutoCAD workstation globally will have a custom ribbon with a symbols launch button to initialise the DCL Symbol Grids. The initialiser is as follows:
 
-<i>^C^C(if (not c:pmsymbols)(load "ghsymbols.lsp"))(ghsymbols)</i>
+<i>^C^C(if (not c:ghsymbols)(load "ghsymbols.lsp"))(ghsymbols)</i>
 
 The command above fires the ghsymbols governance router lisp delegator. 
 
