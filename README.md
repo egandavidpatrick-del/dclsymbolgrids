@@ -13,7 +13,7 @@ A bespoke AutoLISP and DCL CAD utility developed as an enterprise standards fram
 
 Standard CAD Tool Palettes quickly become unwieldy as discipline libraries grow, forcing engineers into intensive manual scrolling while leaving block scaling, layer assignment, and file paths vulnerable to local user overrides. Across multi-office engineering organisations, maintaining consistent palette configurations and network paths is notoriously brittle.
 
-The DCL Symbols Grid solves this by combining dynamic environment-variable path resolution, real-time plain-English keyword search, discipline category filtering, on-demand layer generation, 1:1 scale enforcement, and conditional attribute prompting into a single, zero-clutter modal CAD workflow.
+The DCL Symbols Grid solves this by combining dynamic profile-variable path resolution, real-time plain-English keyword search, discipline category filtering, on-demand layer generation, 1:1 scale enforcement, and conditional attribute prompting into a single, zero-clutter modal CAD workflow.
 
 ### Repository Scope
 
