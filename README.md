@@ -113,7 +113,7 @@ This repository includes:
 | GH_ELEC_617.dcl                     | DCL (Dialog Control Language)                                             | Defines the modal 6×8 visual grid layout, search/category controls, and scale inputs                                            |
 | GH_ELEC_617.slb                     | Compiled CAD Vector Slide Archive                                         | Stores pre-rendered vector previews for instant zero-lag tile rendering                                                         |
 | Symbols.lsp                         | Classic AutoLISP                                                          | Controls DCL event handling, search filtering, environment-variable path resolution, layer generation, and block insertion      |
-| ghsymbols.lsp                       | Classic AutoLISP                                                          | Controls DCL event handling, search filtering, environment-variable path resolution, layer generation, and block insertion      |
+| ghsymbols.lsp                       | Classic AutoLISP                                                          | Scans configured `GH_*` environment variables, presents a command-line selector when multiple disciplines exist, and delegates execution     |
 --- 
 
 [Back to top](#enterprise-project)
