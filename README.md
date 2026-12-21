@@ -277,7 +277,7 @@ In production case-study benchmarking across a **100-symbol IEEE electrical libr
   
 * **100% Viewport Recovery:** Unlike docked palettes that permanently occupy 15%–25% of screen space, the transient DCL dialog unloads immediately upon symbol selection, returning **100% of the active drawing canvas**.
   
-* **Zero Layer Bloat & 100% Standards Compliance:** Every placed symbol lands automatically on its designated discipline layer (`E-HV`, `E-LV`, `E-SWG`) at a verified **1:1 scale**, while unused discipline layers are never created in the drawing database—and pressing `Esc` mid-command leaves the drawing completely untouched.
+* **Zero Layer Bloat & 100% Standards Compliance:** Every placed symbol lands automatically on its designated discipline layer (`E-HV`, `E-LV`, `E-SWG`) at a verified **1:1 scale**, while unused discipline layers are never created in the drawing database—and pressing `Esc` mid command leaves the drawing completely untouched.
   
 * **Zero-Touch Library Relocation:** Migrating the entire symbol repository across local drives, network shares, or cloud directories requires updating a single profile variable (`GH_*`), resulting in **zero broken icon paths** and **zero AutoLISP code edits**.
 
