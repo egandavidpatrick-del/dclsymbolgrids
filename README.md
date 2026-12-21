@@ -170,7 +170,7 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 * **Eliminates Palette Scrolling:** Combines a real-time plain-English keyword search and discipline category filter (`All Categories`, `HV`, `LV`, `Switchgear`) across a high-density 48-tile (`6 × 8`) slide grid so any symbol can be located in seconds.
 * **Reclaims Full Screen Space:** Runs as a transient modal dialog that closes immediately upon symbol selection, returning 100% of the drawing viewport without permanent docking palettes.
 * **Enforces Drawing Standards Automatically:** Generates the required discipline layer (`E-HV`, `E-LV`, `E-SWG`) on demand only when a block is placed, inserts master `.dwg` blocks at a verified 1:1 scale factor, and launches `DDATTE` attribute editing exclusively when attributed blocks are inserted.
-* **Zero-Touch Enterprise Deployment:** Resolves all `.dcl`, `.slb`, and `.dwg` paths dynamically through OS environment variables (`GH_*`) with zero external `.NET`, ARX, or `vl-*` dependencies—enabling seamless IT relocation across servers or cloud drives and native compatibility across AutoCAD, BricsCAD, progeCAD, and IntelliCAD.
+* **Zero-Touch Enterprise Deployment:** Resolves all `.dcl`, `.slb`, and `.dwg` paths dynamically through AutoCAD registry profile variables (`GH_*`) with zero external `.NET`, ARX, or `vl-*` dependencies—enabling seamless IT relocation across servers or cloud drives and native compatibility across AutoCAD, BricsCAD, progeCAD, and IntelliCAD.
 
 ---
 [Back to top](#enterprise-project)
