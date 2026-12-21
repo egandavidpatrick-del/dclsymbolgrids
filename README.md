@@ -128,7 +128,7 @@ DCL Symbols Grid follows a decoupled, three-tier enterprise CAD architecture tha
 
 | Component | Technology | Responsibility |
 | :--- | :--- | :--- |
-| **OS Environment Variables** | Windows System / User Env (`GH_*`) | Decouples physical network, local, or cloud paths from application code for zero-touch IT relocation |
+| **Profile Variables** | Windows System / User Env (`GH_*`) | Decouples physical network, local, or cloud paths from application code for zero-touch IT relocation |
 | **Governance Router (`ghsymbols.lsp`)** | Classic AutoLISP | Scans configured `GH_*` environment variables, presents a command-line selector when multiple disciplines exist, and delegates execution |
 | **Core Driver (`Symbols.lsp`)** | Classic AutoLISP (`vl-*` free) | Manages DCL dialog lifecycle, real-time substring search, pagination, on-demand layer creation (`entmake`), 1:1 block insertion, and conditional `DDATTE` attribute editing |
 | **Dialog UI (`GH_ELEC_617.dcl`)** | DCL (Dialog Control Language) | Renders the modal 48-tile (`6 × 8`) visual grid, category dropdown, keyword search bar, and insertion scale input |
@@ -208,7 +208,7 @@ Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCen
 
 **DCL Symbols Grid** is engineered for zero-touch enterprise rollout, relying strictly on native Windows OS environment variables and a locked-down, read-only directory structure rather than local registry hacks, hardcoded drive letters, or user-editable profile paths.
 
-#### 1. OS Environment-Variable Resolution (`GH_*`)
+#### 1. Profile-Variable Resolution (`GH_*`)
 Physical storage locations are decoupled from application logic via Windows System or User environment variables pushed through **Group Policy (GPO)** or **Microsoft Intune**:
 
 #### Global Deployment Strategy
