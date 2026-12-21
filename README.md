@@ -113,7 +113,7 @@ This repository includes:
 | GH_ELEC_617.dcl                     | DCL (Dialog Control Language)                                             | Defines the modal 6×8 visual grid layout, search/category controls, and scale inputs                                            |
 | GH_ELEC_617.slb                     | Compiled CAD Vector Slide Archive                                         | Stores pre-rendered vector previews for instant zero-lag tile rendering                                                         |
 | Symbols.lsp                         | Classic AutoLISP                                                          | Controls DCL event handling, search filtering, environment-variable path resolution, layer generation, and block insertion      |
-
+| ghsymbols.lsp                       | Classic AutoLISP                                                          | Controls DCL event handling, search filtering, environment-variable path resolution, layer generation, and block insertion      |
 --- 
 
 [Back to top](#enterprise-project)
@@ -221,7 +221,7 @@ C:\ProgramData\PM_CAD_Standards\Startup_LISP
 
 Every AutoCAD workstation globally will have a custom ribbon with a symbols launch button to initialise the DCL Symbol Grids. The initialiser is as follows:
 
-^C^C(if (not c:pmsymbols)(load "ghsymbols.lsp"))(ghsymbols)
+<i>^C^C(if (not c:pmsymbols)(load "ghsymbols.lsp"))(ghsymbols)</i>
 
 The command above fires the ghsymbols governance router lisp delegator. 
 
@@ -256,8 +256,6 @@ GH_CAD_STANDARDS/
 * **Zero External Dependencies:** Built in 100% pure classic AutoLISP and DCL (`vl-*` free), eliminating `.NET` runtime version conflicts, ARX recompilation across CAD releases, and third-party DLL security whitelisting.
 * **Multi-CAD Engine Support:** Runs natively on **AutoCAD**, **BricsCAD**, **progeCAD**, and **IntelliCAD** using standard built-in DCL and slide-library (`slide_image`) rendering engines.
 * **Non-Destructive Drawing Execution:** Verifies target `.dwg` block availability *before* modifying active layers or system variables, and wraps execution in local `*error*` handlers so `Esc` cancellations leave the drawing environment completely untouched.
-
-
 
 ---
 [Back to top](#enterprise-project)
