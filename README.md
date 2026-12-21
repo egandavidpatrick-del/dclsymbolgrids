@@ -213,7 +213,17 @@ Physical storage locations are decoupled from application logic via Windows Syst
 
 #### Global Deployment Strategy
 
-To eliminate latency across international offices, global deployment relies on Differential File Synchronisation (local caching and SSD mirroring). This approach ensures that the central master file—along with any real-time updates—is pushed instantly to every workstation worldwide. By running locally rather than over a network, users experience near-instantaneous speeds when navigating the DCL Symbol Grids.
+To eliminate latency across international offices, global deployment relies on Differential File Synchronisation (local caching and SSD mirroring). This approach ensures that the central master file—along with any real-time updates—is pushed instantly to every workstation worldwide. By running locally rather than over a network, users experience near-instantaneous speeds when navigating the DCL Symbol Grids. The AutoCAD registry profile variables would typically point to the directories as defined below on each workstation as shown in the example enterprise path column below:
+
+The following directory has to be included in the AutoCAD search path for each workstation:
+
+C:\ProgramData\PM_CAD_Standards\Startup_LISP
+
+Every AutoCAD workstation globally will have a custom ribbon with a symbols launch button to initialise the DCL Symbol Grids. The initialiser is as follows:
+
+^C^C(if (not c:pmsymbols)(load "ghsymbols.lsp"))(ghsymbols)
+
+The command above fires the ghsymbols governance router lisp delegator. 
 
 
 | Environment Variable | Target Discipline Library | Example Enterprise Path |
