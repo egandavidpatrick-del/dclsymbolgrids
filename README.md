@@ -233,7 +233,7 @@ The command above fires the ghsymbols governance router lisp delegator.
 | **`GH_PID_ISA`** | ISA S5.1 Process & Instrumentation | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_PID_ISA` |
 | **`GH_MECH_ISO`** | ISO Mechanical & Piping Symbols | `C:\ProgramData\GH_CAD_STANDARDS\Symbols\GH_MECH_ISO` |
 
-* **Independent Relocation:** IT administrators can migrate the entire `Symbols` tree—or offload a single discipline library to a regional DFS share or cloud cache—simply by updating its profile variable, with zero changes required in `ghsymbols.lsp` or `Symbols.lsp`.
+* **Independent Relocation:** IT administrators can migrate the entire `Symbols` tree or offload a single discipline library to a regional DFS share or cloud cache simply by updating its profile variable, with zero changes required in `ghsymbols.lsp` or `Symbols.lsp`.
 * **Graceful Offline Fallback:** If an profile variable is unset during local workstation testing, the driver notifies the user No symbol library configured.
 
 #### 2. Standardised Repository Topology
