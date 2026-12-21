@@ -219,7 +219,7 @@ The following directory has to be included in the AutoCAD search path for each w
 
 <i>C:\ProgramData\PM_CAD_Standards\Startup_LISP</i>
 
-Every AutoCAD workstation globally will have a custom ribbon with a symbols launch button to initialise the DCL Symbol Grids. The initialiser is as follows:
+Every AutoCAD workstation globally will have a custom ribbon with a symbols launch button to initialise the DCL Symbol Grids. The initialiser command is as follows:
 
 <i>^C^C(if (not c:ghsymbols)(load "ghsymbols.lsp"))(ghsymbols)</i>
 
