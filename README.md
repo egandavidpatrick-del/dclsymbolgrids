@@ -213,7 +213,7 @@ Physical storage locations are decoupled from application logic via AutoCAD regi
 
 #### Global Deployment Strategy
 
-To eliminate latency across international offices, global deployment relies on Differential File Synchronisation (local caching and SSD mirroring). This approach ensures that the central master file—along with any real-time updates—is pushed instantly to every workstation worldwide. By running locally rather than over a network, users experience near-instantaneous speeds when navigating the DCL Symbol Grids. The AutoCAD registry profile variables would typically point to the directories as defined below on each workstation as shown in the example enterprise path column below:
+To eliminate latency across international offices, global deployment relies on Differential File Synchronisation (local caching and SSD mirroring). This approach ensures that the central master file along with any real-time updates is pushed instantly to every workstation worldwide. By running locally rather than over a network, users experience near-instantaneous speeds when navigating the DCL Symbol Grids. The AutoCAD registry profile variables would typically point to the directories as defined below on each workstation as shown in the example enterprise path column below:
 
 The following directory has to be included in the AutoCAD search path for each workstation:
 
