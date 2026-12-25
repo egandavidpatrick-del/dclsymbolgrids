@@ -28,7 +28,7 @@ Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, 
 
 <i>Preloaded with 100 sample symbols, DCL Symbol Grids provides a fast, intuitive way to locate and insert standardised CAD blocks in just a few clicks. Filtering and rendering across large symbol libraries executes almost instantaneously</i>
 <p align="left">
-<img src="/images/image1.png" width="75%" alt="Auto Document Issue Updater Main User Interface">
+<img src="/images/image1.png" width="75%" alt="DCL Symbol Grids Main User Interface">
 </p>
 💡 **Tip:** Click the hero image to view the full-size version.
 
