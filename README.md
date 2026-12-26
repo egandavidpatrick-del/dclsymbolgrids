@@ -43,7 +43,7 @@ Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, 
 | 🌐 [Platform Overview](#platform-overview) | 🔴 [Live Demo](#live-demo) | ✨ [Key Features](#key-features) | 📊 [Results](#results) |
 | 💡 [Solution](#solution) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 🏗️ [Architecture](#enola-architecture) | 🚦 [Project Status](#project-status) |
 | 👥 [Who Is It For](#who-is-it-for) | 📦 [Contents](#repository-contents) | 🛠️ [Tech Stack](#tech-stack) | 👤 [Author](#author) |
-| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#documentation) | ⚙️ [Infrastructure](#operational-infrastructure) | |
+| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#documentation) | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | |
 
 
 ---
@@ -204,7 +204,7 @@ Traditional CAD symbol workflows rely on **Tool Palettes (`.xtp`)**, **DesignCen
 ---
 [Back to top](#enterprise-project)
 <a id="operational-infrastructure"></a>
-## ⚙️ Operational Infrastructure
+## ⚙️ System Prerequisites & Hardware
 
 **DCL Symbol Grids** is engineered for zero-touch enterprise rollout, relying strictly on AutoCAD registry profile variables and a locked-down, read-only directory structure rather than local registry hacks, hardcoded drive letters, or user-editable profile paths.
 
