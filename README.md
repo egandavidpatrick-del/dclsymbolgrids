@@ -37,12 +37,14 @@ Instead of forcing engineers to scroll endlessly through crowded Tool Palettes, 
 
 ## 📑 Table of Contents
 
-| 📖 Overview | 🛠️ Technical | 📚 Resources | 📈 About |
+
+| 📖 Overview | 📚 Resources | 🛠️ Technical | 📈 About |
 |:-----------:|:------------:|:------------:|:----------:|
-| 🌐 [Platform Overview](#platform-overview) | ✨ [Key Features](#key-features) | 📦 [Contents](#repository-contents) | 📊 [Results](#results) |
-| 💡 [Solution](#solution) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
-| 👥 [Who Is It For](#who-is-it-for) |🏗️ [Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
-| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [Infrastructure](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
+| 🌐 [Platform Overview](#platform-overview) | 🔴 [Live Demo](#live-demo) | ✨ [Key Features](#key-features) | 📊 [Results](#results) |
+| 💡 [Solution](#solution) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 🏗️ [Architecture](#enola-architecture) | 🚦 [Project Status](#project-status) |
+| 👥 [Who Is It For](#who-is-it-for) | 📦 [Contents](#repository-contents) | 🛠️ [Tech Stack](#tech-stack) | 👤 [Author](#author) |
+| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#documentation) | ⚙️ [Infrastructure](#operational-infrastructure) | |
+
 
 ---
 ## 🏗 Software Design Philosophy
